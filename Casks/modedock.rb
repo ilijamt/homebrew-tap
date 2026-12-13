@@ -1,6 +1,6 @@
 cask "modedock" do
-  version "0.3.0"
-  sha256 "71be63b5c9f070750db21a0275d0ff4d429a1b63128f87359d0e29988991b98a"
+  version "0.4.0"
+  sha256 "08358f12157a2cc7be56c27684633ddd90f9914840cbe9c2c668a78c9355f7a8"
 
   url "https://github.com/ilijamt/modedock/releases/download/v#{version}/ModeDock-#{version}.dmg"
   name "ModeDock"
